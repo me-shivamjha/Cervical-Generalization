@@ -1,0 +1,23 @@
+# requirements.txt
+# Install with: pip install -r requirements.txt
+#
+# Core deep learning
+torch>=2.0.0
+torchvision>=0.15.0
+# Data science
+numpy>=1.24.0
+pandas>=1.5.0
+scikit-learn>=1.2.0
+# Image processing
+Pillow>=9.0.0
+opencv-python>=4.7.0
+# Visualisation
+matplotlib>=3.6.0
+seaborn>=0.12.0
+# t-SNE / UMAP
+scikit-learn>=1.2.0   # includes TSNE
+# Optional but recommended: umap-learn>=0.5.3
+# Progress bars
+tqdm>=4.64.0
+# Experiment tracking (optional but strongly recommended)
+# tensorboard>=2.12.0

@@ -1,0 +1,47 @@
+{
+  "experiment": "baseline_resnet50_sipakmed_on_sipakmed",
+  "n_samples": 810,
+  "accuracy": 0.8753,
+  "macro_f1": 0.637,
+  "weighted_f1": 0.8767,
+  "per_class_f1": {
+    "NILM": 0.9195,
+    "LSIL": 0.7514,
+    "HSIL": 0.877,
+    "Carcinoma": 0.0
+  },
+  "auroc": NaN,
+  "confusion_matrix": [
+    [
+      440,
+      34,
+      8,
+      0
+    ],
+    [
+      28,
+      130,
+      7,
+      0
+    ],
+    [
+      7,
+      17,
+      139,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n        NILM       0.93      0.91      0.92       482\n        LSIL       0.72      0.79      0.75       165\n        HSIL       0.90      0.85      0.88       163\n   Carcinoma       0.00      0.00      0.00         0\n\n    accuracy                           0.88       810\n   macro avg       0.64      0.64      0.64       810\nweighted avg       0.88      0.88      0.88       810\n",
+  "class_distribution": {
+    "NILM": 482,
+    "LSIL": 165,
+    "HSIL": 163,
+    "Carcinoma": 0
+  }
+}

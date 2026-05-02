@@ -1,0 +1,47 @@
+{
+  "experiment": "dann_resnet50_herlev_on_herlev",
+  "n_samples": 184,
+  "accuracy": 0.5543,
+  "macro_f1": 0.5439,
+  "weighted_f1": 0.5449,
+  "per_class_f1": {
+    "NILM": 0.6226,
+    "LSIL": 0.6087,
+    "HSIL": 0.5,
+    "Carcinoma": 0.4444
+  },
+  "auroc": 0.784,
+  "confusion_matrix": [
+    [
+      33,
+      7,
+      4,
+      5
+    ],
+    [
+      3,
+      28,
+      4,
+      1
+    ],
+    [
+      15,
+      19,
+      29,
+      6
+    ],
+    [
+      6,
+      2,
+      10,
+      12
+    ]
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n        NILM       0.58      0.67      0.62        49\n        LSIL       0.50      0.78      0.61        36\n        HSIL       0.62      0.42      0.50        69\n   Carcinoma       0.50      0.40      0.44        30\n\n    accuracy                           0.55       184\n   macro avg       0.55      0.57      0.54       184\nweighted avg       0.56      0.55      0.54       184\n",
+  "class_distribution": {
+    "NILM": 49,
+    "LSIL": 36,
+    "HSIL": 69,
+    "Carcinoma": 30
+  }
+}

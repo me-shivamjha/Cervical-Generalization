@@ -1,0 +1,16 @@
+# Ignore large data folders
+data/
+datasets/
+raw_images/
+
+# Ignore model weights
+*.pth
+*.h5
+*.onnx
+
+# Ignore python cache and checkpoints
+__pycache__/
+.ipynb_checkpoints/
+
+# Virtual Environment (Do NOT push this)
+venv/
